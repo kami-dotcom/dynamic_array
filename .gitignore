@@ -1,0 +1,20 @@
+# Generated build files and IDE settings
+build/
+build-tests/
+out/
+.vs/
+.idea/
+cmake-build-*/
+Debug/
+Release/
+x64/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+
